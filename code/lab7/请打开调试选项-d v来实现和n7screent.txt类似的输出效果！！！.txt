@@ -1,0 +1,3 @@
+输入指令：
+./nachos -x ../test/sort.noff -d v
+实现和n7screent.txt类似的效果！！！
